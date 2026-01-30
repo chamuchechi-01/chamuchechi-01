@@ -8,33 +8,6 @@ I'm a 12-year-old software prodigy passionate about **AI, machine learning, soft
 
 ---<br><br>
 
-### 💻 Skills & Expertise<br><br>
-
-#### Programming & Backend
-- **Python & Frameworks:** Django, Flask, FastAPI, and more<br>
-- **APIs:** REST, GraphQL, SOAP<br>
-- **Software Engineering & DevOps:** MLOps, CI/CD, Docker, Kubernetes<br>
-- **Databases:** MySQL, SQL, NoSQL<br><br>
-
-#### Frontend & Full-Stack
-- **Frontend:** HTML, CSS, JavaScript, Angular, React, TypeScript<br>
-- **Mobile & Cross-Platform:** Flutter<br>
-- **Backend:** Node.js, Express.js, Django, FastAPI<br><br>
-
-#### Machine Learning & AI
-- Computer Vision<br>
-- NLP<br>
-- Deep Learning (TensorFlow, PyTorch)<br>
-- Predictive Modeling<br><br>
-
-#### Tools & Other
-- Git & GitHub<br>
-- Cloud Platforms: AWS, GCP, Azure<br>
-- Agile & Scrum methodologies<br>
-- Expertise across multiple modern frameworks<br><br>
-
----<br><br>
-
 ### 🌟 Achievements
 - Built full-stack applications integrating **APIs, AI, and modern frameworks**.<br>
 - Implemented **MLOps pipelines** and advanced machine learning models.<br>
