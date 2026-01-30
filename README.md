@@ -26,7 +26,6 @@ I'm a 12-year-old software prodigy passionate about **AI, machine learning, soft
 ![](https://nirzak-streak-stats.vercel.app/?user=chamuchechi-01&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=chamuchechi-01&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=chamuchechi-01&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
