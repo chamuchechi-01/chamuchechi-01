@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2016<br>📚 I'm currently learning Rust<br>🎯 Goals: IDK</p>
+<p align="left">✨ Creating bugs since 2016<br>📚 I'm currently learning Rust<br>🎯 I use Gentoo BTW</p>
 
 ###
 
